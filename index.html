@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="meta.title">Онлайн-запрошення на весілля з конвертом</title>
+  <meta name="description" content="Весільні онлайн-запрошення під ключ: конверт, що відкривається, анкета гостей, таймер, програма і мапа.">
+  <meta property="og:title" content="Онлайн-запрошення на весілля з конвертом">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Весільний сайт-запрошення за кілька годин. До 1200 грн, оплата після роботи.">
+  <meta property="og:url" content="https://weddingsite.website/">
+  <meta property="og:image" content="https://weddingsite.website/img/og.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://weddingsite.website/">
+  <meta name="theme-color" content="#fbf8f3">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Great+Vibes&family=Marck+Script&family=Lobster&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Yeseva+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/intros.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="hdr" id="top">
+    <div class="wrap hdr-in">
+      <a class="logo" href="#top" data-brand></a>
+      <nav class="nav">
+        <a href="#top" data-i18n="nav.home"></a>
+        <a href="#designs" data-i18n="nav.designs"></a>
+      </nav>
+      <div class="hdr-right">
+        <div class="lang" data-lang-switch></div>
+        <a class="btn btn-sm" href="#order" data-i18n="nav.order"></a>
+        <button class="burger" aria-label="Меню" id="burger"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mnav" id="mnav">
+      <a href="#top" data-i18n="nav.home"></a>
+      <a href="#designs" data-i18n="nav.designs"></a>
+      <a href="#order" data-i18n="nav.order"></a>
+      <div class="mnav-row"><div class="lang" data-lang-switch></div><div class="socials" data-socials></div></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Герой -->
+    <section class="hero">
+      <div class="wrap hero-in">
+        <div class="hero-text">
+          <h1><span data-i18n="hero.title1"></span><br><em data-i18n="hero.title2"></em></h1>
+          <p class="hero-sub" data-i18n="hero.sub"></p>
+          <div class="hero-cta">
+            <a class="btn" href="#order" data-i18n="hero.cta"></a>
+            <a class="btn btn-ghost" href="#designs" data-i18n="hero.cta2"></a>
+          </div>
+          <p class="hero-note" data-i18n="hero.note"></p>
+        </div>
+        <div class="hero-demo">
+          <div class="hero-stage">
+            <div class="hero-env" id="heroEnv"></div>
+            <div class="phone hero-phone"><div class="phone-screen" id="heroScreen"></div></div>
+          </div>
+          <p class="hero-tap" data-i18n="hero.tap"></p>
+          <div class="thumbs-wrap">
+            <button class="arr" data-dir="-1" aria-label="Назад">&#8249;</button>
+            <div class="thumbs" id="thumbs"></div>
+            <button class="arr" data-dir="1" aria-label="Вперед">&#8250;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Что умею -->
+    <section class="sec">
+      <div class="wrap">
+        <h2 class="h2" data-i18n="feat.title"></h2>
+        <p class="lead" data-i18n="feat.sub"></p>
+        <div class="feats" id="feats"></div>
+      </div>
+    </section>
+
+    <!-- Как это работает -->
+    <section class="sec sec-tint">
+      <div class="wrap">
+        <h2 class="h2" data-i18n="steps.title"></h2>
+        <ol class="steps">
+          <li><b>01</b><h3 data-i18n="s1.t"></h3><p data-i18n="s1.d"></p></li>
+          <li><b>02</b><h3 data-i18n="s2.t"></h3><p data-i18n="s2.d"></p></li>
+          <li><b>03</b><h3 data-i18n="s3.t"></h3><p data-i18n="s3.d"></p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="sec" id="designs">
+      <div class="wrap">
+        <h2 class="h2" data-i18n="gal.title"></h2>
+        <p class="lead" data-i18n="gal.sub"></p>
+        <div class="filters" id="filters"></div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </section>
+
+    <!-- Свой дизайн -->
+    <section class="own">
+      <div class="wrap own-in">
+        <div>
+          <h2 class="h2" data-i18n="own.title"></h2>
+          <p data-i18n="own.sub"></p>
+        </div>
+        <a class="btn btn-light" href="#" data-want="own" target="_blank" rel="noopener" data-i18n="own.cta"></a>
+      </div>
+    </section>
+
+    <!-- Заказ -->
+    <section class="sec sec-tint" id="order">
+      <div class="wrap order-in">
+        <h2 class="h2" data-i18n="ord.title"></h2>
+        <p class="lead" data-i18n="ord.sub"></p>
+        <div class="contact-btns" data-socials-big></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="wrap ftr-in">
+      <div>
+        <a class="logo" href="#top" data-brand></a>
+        <p data-i18n="foot.text"></p>
+      </div>
+      <div class="socials" data-socials></div>
+      <div class="lang" data-lang-switch></div>
+    </div>
+  </footer>
+
+  <!-- Окно просмотра дизайна -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-bg" data-close></div>
+    <button class="modal-x" data-close aria-label="Закрити">&times;</button>
+    <div class="modal-box">
+      <button class="modal-arr prev" data-step="-1" aria-label="Назад">&#8249;</button>
+      <div class="phone modal-phone"><div class="phone-screen" id="modalScreen"></div></div>
+      <button class="modal-arr next" data-step="1" aria-label="Вперед">&#8250;</button>
+      <div class="modal-info">
+        <h3 id="modalName"></h3>
+        <p id="modalDesc"></p>
+        <a class="btn" href="#" id="modalWant" target="_blank" rel="noopener" data-i18n="gal.want"></a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/themes.js"></script>
+  <script src="js/intros.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
